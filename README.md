@@ -64,6 +64,9 @@ graph TD
 ### Build & Run
 ```bash
 # Clone the repository
+
+**Live showcase:** <https://bosaj.github.io/csharp-dotnet-enterprise-suite/> (README and notebooks rendered on GitHub Pages)
+
 git clone https://github.com/Bosaj/csharp-dotnet-enterprise-suite.git
 cd csharp-dotnet-enterprise-suite
 
